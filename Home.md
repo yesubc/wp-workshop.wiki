@@ -1,1 +1,1 @@
-Welcome to the wp-workshop wiki!
+Welcome to the WordPress workshop wiki!
